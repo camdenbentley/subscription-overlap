@@ -106,6 +106,15 @@ subscription-overlap examples/chase.csv --format csv --csv-section overlaps
 ```
 
 
+### Renewal calendar
+
+```bash
+subscription-overlap examples/chase.csv examples/amex.csv --format ics --output renewals.ics
+subscription-overlap examples/chase.csv --format ics --calendar-days 90 --reminder-days 7 --output renewals.ics --force
+```
+
+Import `renewals.ics` into Google Calendar, Apple Calendar, or Outlook. It contains an all-day event for each expected renewal of every active subscription, starting from the analysis date (`--as-of`, or the latest transaction) and covering 365 days by default. Each event reminds you three days beforehand at 09:00 local time; use `--reminder-days -1` to omit reminders. Events include recorded price changes and overlap recommendations. Possibly cancelled subscriptions are omitted. Dates are estimates; generate a new calendar after importing newer statements. Older statements produce a calendar relative to those statements, so set `--as-of` to today to start from the current date.
+
 Recommend services based on actual usage:
 
 ```bash

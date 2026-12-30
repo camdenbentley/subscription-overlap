@@ -86,6 +86,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     out = p.add_argument_group("output")
     out.add_argument("-f", "--format", choices=FORMATS, default="text", help="report format (default: text)")
+    out.add_argument("--calendar-days", type=int, default=None, metavar="N",
+                     help="days of renewals to include with --format ics, starting at --as-of (default: 365)")
+    out.add_argument("--reminder-days", type=int, default=None, metavar="N",
+                     help="calendar reminder in days before each renewal; -1 disables reminders (default: 3)")
     out.add_argument("--csv-section", choices=CSV_SECTIONS, default="subscriptions",
                      help="section to export with --format csv (default: subscriptions)")
     out.add_argument("--sort", choices=("annual", "name", "next"), default="annual",
@@ -167,6 +171,10 @@ def run(args: argparse.Namespace) -> int:
     if args.keep == "most-used" and not args.usage:
         raise InputError("--keep most-used requires --usage CSV")
 
+    for name in ("calendar_days", "reminder_days"):
+        if getattr(args, name) is not None and args.format != "ics":
+            raise InputError("--" + name.replace("_", "-") + " requires --format ics")
+
     inputs = list(args.files) + list(args.catalog) + ([args.usage] if args.usage else [])
     if args.output:
         check_output(args.output, inputs, args.force)
@@ -227,6 +235,8 @@ def run(args: argparse.Namespace) -> int:
                 report, args.format,
                 limit=None if args.limit < 0 else args.limit,
                 summary_only=args.summary, csv_section=args.csv_section,
+                calendar_days=args.calendar_days if args.calendar_days is not None else 365,
+                reminder_days=args.reminder_days if args.reminder_days is not None else 3,
             )
 
     if args.output:

@@ -9,7 +9,7 @@ import unicodedata
 from decimal import Decimal
 from typing import Optional
 
-FORMATS = ("text", "markdown", "md", "json", "csv")
+FORMATS = ("text", "markdown", "md", "json", "csv", "ics")
 CSV_SECTIONS = ("subscriptions", "overlaps", "flags")
 
 
@@ -98,7 +98,11 @@ def render_csv(report: dict, section: str = "subscriptions") -> str:
 
 
 def render(report: dict, format: str = "text", limit: Optional[int] = None,
-           summary_only: bool = False, csv_section: str = "subscriptions") -> str:
+           summary_only: bool = False, csv_section: str = "subscriptions",
+           calendar_days: int = 365, reminder_days: int = 3) -> str:
+    if format == "ics":
+        from .calendar_export import render_calendar
+        return render_calendar(report, days=calendar_days, reminder_days=reminder_days)
     if format == "json":
         return json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     if format == "csv":
