@@ -1,0 +1,6 @@
+id,Customer Email,Amount Paid,Currency,Date (UTC),Status,Description
+in_001,user@example.com,1,USD,2026-10-10 12:00,Paid,NOTION LABS
+in_002,user@example.com,10.00,USD,2026-10-17 12:00,Paid,NOTION LABS
+in_003,user@example.com,10.00,USD,2026-11-17 12:00,Paid,NOTION LABS
+in_004,user@example.com,10.00,USD,2026-12-17 12:00,Paid,NOTION LABS
+in_005,user@example.com,10.00,USD,2026-12-18 12:00,Open,NOTION LABS

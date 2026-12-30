@@ -1,0 +1,3229 @@
+{
+  "version": 1,
+  "categories": {
+    "AI chat assistants": {
+      "overlap": true
+    },
+    "AI coding assistants": {
+      "overlap": true
+    },
+    "AI image and video generation": {
+      "overlap": true
+    },
+    "Writing assistants": {
+      "overlap": true
+    },
+    "Email marketing": {
+      "overlap": true
+    },
+    "SMS marketing": {
+      "overlap": true
+    },
+    "Product reviews": {
+      "overlap": true
+    },
+    "Upsells and cross-sells": {
+      "overlap": true
+    },
+    "Customer subscription billing": {
+      "overlap": true
+    },
+    "Loyalty and referrals": {
+      "overlap": true
+    },
+    "Shipping and order tracking": {
+      "overlap": true
+    },
+    "Returns management": {
+      "overlap": true
+    },
+    "Landing page builders": {
+      "overlap": true
+    },
+    "Website builders": {
+      "overlap": true
+    },
+    "Online store platforms": {
+      "overlap": true,
+      "note": "A generic Shopify charge may bundle several Shopify apps; compare it with your Shopify bills."
+    },
+    "Customer support": {
+      "overlap": true
+    },
+    "Marketing analytics": {
+      "overlap": true
+    },
+    "Website behavior analytics": {
+      "overlap": true
+    },
+    "SEO and keyword research": {
+      "overlap": true
+    },
+    "Social media scheduling": {
+      "overlap": true
+    },
+    "Advertising": {
+      "overlap": false,
+      "note": "Usage-based advertising is excluded by default."
+    },
+    "Design tools": {
+      "overlap": true
+    },
+    "Stock media": {
+      "overlap": true
+    },
+    "Video editing and screen recording": {
+      "overlap": true
+    },
+    "Video streaming": {
+      "overlap": true
+    },
+    "Live TV streaming": {
+      "overlap": true
+    },
+    "Music streaming": {
+      "overlap": true
+    },
+    "Audiobooks and reading": {
+      "overlap": true
+    },
+    "Cloud storage": {
+      "overlap": true
+    },
+    "Backup services": {
+      "overlap": true
+    },
+    "Password managers": {
+      "overlap": true
+    },
+    "VPN services": {
+      "overlap": true
+    },
+    "Project management": {
+      "overlap": true
+    },
+    "Note-taking": {
+      "overlap": true
+    },
+    "Team messaging": {
+      "overlap": true
+    },
+    "Video meetings": {
+      "overlap": true
+    },
+    "Meeting transcription": {
+      "overlap": true
+    },
+    "Office productivity suites": {
+      "overlap": true
+    },
+    "Workflow automation": {
+      "overlap": true
+    },
+    "Accounting": {
+      "overlap": true
+    },
+    "CRM": {
+      "overlap": true
+    },
+    "Scheduling": {
+      "overlap": true
+    },
+    "Forms and surveys": {
+      "overlap": true
+    },
+    "E-signatures": {
+      "overlap": true
+    },
+    "Web hosting": {
+      "overlap": true
+    },
+    "Domains and DNS": {
+      "overlap": false,
+      "note": "Different domains are often registered with different providers."
+    },
+    "Code hosting": {
+      "overlap": true
+    },
+    "Cloud infrastructure": {
+      "overlap": false,
+      "note": "Usage-based cloud bills are excluded by default."
+    },
+    "Databases and spreadsheets": {
+      "overlap": true
+    },
+    "Fitness and wellness": {
+      "overlap": true,
+      "note": "Some fitness services cover different activities; review before cancelling."
+    },
+    "Meditation": {
+      "overlap": true
+    },
+    "News": {
+      "overlap": true
+    },
+    "Online learning": {
+      "overlap": true
+    },
+    "Shopping memberships": {
+      "overlap": true
+    },
+    "Aggregated app billing": {
+      "overlap": false,
+      "note": "These charges can represent unrelated apps. Check the app store receipt."
+    },
+    "Utilities": {
+      "overlap": false,
+      "note": "Households commonly pay for separate internet and phone services."
+    }
+  },
+  "merchants": [
+    {
+      "name": "ChatGPT",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "chatgpt",
+        "openai",
+        "open ai"
+      ]
+    },
+    {
+      "name": "Claude",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "claude ai",
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "name": "Google Gemini",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "gemini advanced",
+        "google gemini",
+        "google ai pro",
+        "google ai premium",
+        "google one ai premium"
+      ]
+    },
+    {
+      "name": "Perplexity",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "perplexity",
+        "perplexity ai"
+      ]
+    },
+    {
+      "name": "Microsoft Copilot",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "microsoft copilot",
+        "copilot pro",
+        "msft copilot"
+      ]
+    },
+    {
+      "name": "Poe",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "poe com",
+        "quora poe"
+      ]
+    },
+    {
+      "name": "Grok",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "grok",
+        "xai",
+        "x ai"
+      ]
+    },
+    {
+      "name": "Mistral AI",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "DeepSeek",
+      "categories": [
+        "AI chat assistants"
+      ],
+      "aliases": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "GitHub Copilot",
+      "categories": [
+        "AI coding assistants"
+      ],
+      "aliases": [
+        "github copilot"
+      ]
+    },
+    {
+      "name": "Cursor",
+      "categories": [
+        "AI coding assistants"
+      ],
+      "aliases": [
+        "cursor",
+        "anysphere"
+      ]
+    },
+    {
+      "name": "Windsurf",
+      "categories": [
+        "AI coding assistants"
+      ],
+      "aliases": [
+        "windsurf"
+      ]
+    },
+    {
+      "name": "Replit",
+      "categories": [
+        "AI coding assistants"
+      ],
+      "aliases": [
+        "replit"
+      ]
+    },
+    {
+      "name": "Tabnine",
+      "categories": [
+        "AI coding assistants"
+      ],
+      "aliases": [
+        "tabnine"
+      ]
+    },
+    {
+      "name": "Lovable",
+      "categories": [
+        "AI coding assistants"
+      ],
+      "aliases": [
+        "lovable"
+      ]
+    },
+    {
+      "name": "Midjourney",
+      "categories": [
+        "AI image and video generation"
+      ],
+      "aliases": [
+        "midjourney"
+      ]
+    },
+    {
+      "name": "Runway",
+      "categories": [
+        "AI image and video generation"
+      ],
+      "aliases": [
+        "runwayml",
+        "runway ml",
+        "runway"
+      ]
+    },
+    {
+      "name": "Leonardo AI",
+      "categories": [
+        "AI image and video generation"
+      ],
+      "aliases": [
+        "leonardo ai",
+        "leonardoai"
+      ]
+    },
+    {
+      "name": "Ideogram",
+      "categories": [
+        "AI image and video generation"
+      ],
+      "aliases": [
+        "ideogram"
+      ]
+    },
+    {
+      "name": "Kling AI",
+      "categories": [
+        "AI image and video generation"
+      ],
+      "aliases": [
+        "kling ai",
+        "klingai"
+      ]
+    },
+    {
+      "name": "Pika",
+      "categories": [
+        "AI image and video generation"
+      ],
+      "aliases": [
+        "pika labs",
+        "pika art"
+      ]
+    },
+    {
+      "name": "Higgsfield",
+      "categories": [
+        "AI image and video generation"
+      ],
+      "aliases": [
+        "higgsfield"
+      ]
+    },
+    {
+      "name": "Grammarly",
+      "categories": [
+        "Writing assistants"
+      ],
+      "aliases": [
+        "grammarly"
+      ]
+    },
+    {
+      "name": "Jasper",
+      "categories": [
+        "Writing assistants"
+      ],
+      "aliases": [
+        "jasper ai",
+        "jasper"
+      ]
+    },
+    {
+      "name": "Copy.ai",
+      "categories": [
+        "Writing assistants"
+      ],
+      "aliases": [
+        "copy ai"
+      ]
+    },
+    {
+      "name": "Writesonic",
+      "categories": [
+        "Writing assistants"
+      ],
+      "aliases": [
+        "writesonic"
+      ]
+    },
+    {
+      "name": "QuillBot",
+      "categories": [
+        "Writing assistants"
+      ],
+      "aliases": [
+        "quillbot"
+      ]
+    },
+    {
+      "name": "ProWritingAid",
+      "categories": [
+        "Writing assistants"
+      ],
+      "aliases": [
+        "prowritingaid"
+      ]
+    },
+    {
+      "name": "Klaviyo",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "klaviyo"
+      ]
+    },
+    {
+      "name": "Mailchimp",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "mailchimp"
+      ]
+    },
+    {
+      "name": "Omnisend",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "omnisend"
+      ]
+    },
+    {
+      "name": "Brevo",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "brevo",
+        "sendinblue"
+      ]
+    },
+    {
+      "name": "Kit",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "convertkit",
+        "kit com"
+      ]
+    },
+    {
+      "name": "MailerLite",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "mailerlite"
+      ]
+    },
+    {
+      "name": "ActiveCampaign",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "activecampaign",
+        "active campaign"
+      ]
+    },
+    {
+      "name": "Constant Contact",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "constant contact",
+        "constantcontact"
+      ]
+    },
+    {
+      "name": "GetResponse",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "getresponse"
+      ]
+    },
+    {
+      "name": "AWeber",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "aweber"
+      ]
+    },
+    {
+      "name": "Campaign Monitor",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "campaign monitor"
+      ]
+    },
+    {
+      "name": "Beehiiv",
+      "categories": [
+        "Email marketing"
+      ],
+      "aliases": [
+        "beehiiv"
+      ]
+    },
+    {
+      "name": "Postscript",
+      "categories": [
+        "SMS marketing"
+      ],
+      "aliases": [
+        "postscript"
+      ]
+    },
+    {
+      "name": "Attentive",
+      "categories": [
+        "SMS marketing"
+      ],
+      "aliases": [
+        "attentive"
+      ]
+    },
+    {
+      "name": "Recart",
+      "categories": [
+        "SMS marketing"
+      ],
+      "aliases": [
+        "recart"
+      ]
+    },
+    {
+      "name": "Emotive",
+      "categories": [
+        "SMS marketing"
+      ],
+      "aliases": [
+        "emotive"
+      ]
+    },
+    {
+      "name": "SMSBump",
+      "categories": [
+        "SMS marketing"
+      ],
+      "aliases": [
+        "smsbump"
+      ]
+    },
+    {
+      "name": "Judge.me",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "judge me",
+        "judgeme"
+      ]
+    },
+    {
+      "name": "Loox",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "loox"
+      ]
+    },
+    {
+      "name": "Yotpo",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "yotpo"
+      ]
+    },
+    {
+      "name": "Okendo",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "okendo"
+      ]
+    },
+    {
+      "name": "Stamped",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "stamped io",
+        "stamped reviews"
+      ]
+    },
+    {
+      "name": "Trustpilot",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "trustpilot"
+      ]
+    },
+    {
+      "name": "Junip",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "junip"
+      ]
+    },
+    {
+      "name": "REVIEWS.io",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "reviews io"
+      ]
+    },
+    {
+      "name": "Fera",
+      "categories": [
+        "Product reviews"
+      ],
+      "aliases": [
+        "fera ai",
+        "fera reviews"
+      ]
+    },
+    {
+      "name": "ReConvert",
+      "categories": [
+        "Upsells and cross-sells"
+      ],
+      "aliases": [
+        "reconvert"
+      ]
+    },
+    {
+      "name": "AfterSell",
+      "categories": [
+        "Upsells and cross-sells"
+      ],
+      "aliases": [
+        "aftersell"
+      ]
+    },
+    {
+      "name": "Rebuy",
+      "categories": [
+        "Upsells and cross-sells"
+      ],
+      "aliases": [
+        "rebuy"
+      ]
+    },
+    {
+      "name": "Zipify",
+      "categories": [
+        "Upsells and cross-sells"
+      ],
+      "aliases": [
+        "zipify"
+      ]
+    },
+    {
+      "name": "CartHook",
+      "categories": [
+        "Upsells and cross-sells"
+      ],
+      "aliases": [
+        "carthook"
+      ]
+    },
+    {
+      "name": "Bold Upsell",
+      "categories": [
+        "Upsells and cross-sells"
+      ],
+      "aliases": [
+        "bold upsell"
+      ]
+    },
+    {
+      "name": "Frequently Bought Together",
+      "categories": [
+        "Upsells and cross-sells"
+      ],
+      "aliases": [
+        "frequently bought together"
+      ]
+    },
+    {
+      "name": "Honeycomb Upsell",
+      "categories": [
+        "Upsells and cross-sells"
+      ],
+      "aliases": [
+        "honeycomb upsell"
+      ]
+    },
+    {
+      "name": "Recharge",
+      "categories": [
+        "Customer subscription billing"
+      ],
+      "aliases": [
+        "recharge payments",
+        "recharge",
+        "getrecharge"
+      ]
+    },
+    {
+      "name": "Skio",
+      "categories": [
+        "Customer subscription billing"
+      ],
+      "aliases": [
+        "skio"
+      ]
+    },
+    {
+      "name": "Loop Subscriptions",
+      "categories": [
+        "Customer subscription billing"
+      ],
+      "aliases": [
+        "loop subscriptions",
+        "loopwork"
+      ]
+    },
+    {
+      "name": "Seal Subscriptions",
+      "categories": [
+        "Customer subscription billing"
+      ],
+      "aliases": [
+        "seal subscriptions",
+        "seal subscription"
+      ]
+    },
+    {
+      "name": "Appstle",
+      "categories": [
+        "Customer subscription billing"
+      ],
+      "aliases": [
+        "appstle"
+      ]
+    },
+    {
+      "name": "Bold Subscriptions",
+      "categories": [
+        "Customer subscription billing"
+      ],
+      "aliases": [
+        "bold subscriptions"
+      ]
+    },
+    {
+      "name": "Stay AI",
+      "categories": [
+        "Customer subscription billing"
+      ],
+      "aliases": [
+        "stay ai",
+        "stayai"
+      ]
+    },
+    {
+      "name": "Smartrr",
+      "categories": [
+        "Customer subscription billing"
+      ],
+      "aliases": [
+        "smartrr"
+      ]
+    },
+    {
+      "name": "Smile.io",
+      "categories": [
+        "Loyalty and referrals"
+      ],
+      "aliases": [
+        "smile io",
+        "smile rewards",
+        "smile loyalty"
+      ]
+    },
+    {
+      "name": "LoyaltyLion",
+      "categories": [
+        "Loyalty and referrals"
+      ],
+      "aliases": [
+        "loyaltylion",
+        "loyalty lion"
+      ]
+    },
+    {
+      "name": "Rivo",
+      "categories": [
+        "Loyalty and referrals"
+      ],
+      "aliases": [
+        "rivo"
+      ]
+    },
+    {
+      "name": "Growave",
+      "categories": [
+        "Loyalty and referrals"
+      ],
+      "aliases": [
+        "growave"
+      ]
+    },
+    {
+      "name": "ReferralCandy",
+      "categories": [
+        "Loyalty and referrals"
+      ],
+      "aliases": [
+        "referralcandy",
+        "referral candy"
+      ]
+    },
+    {
+      "name": "Rise.ai",
+      "categories": [
+        "Loyalty and referrals"
+      ],
+      "aliases": [
+        "rise ai"
+      ]
+    },
+    {
+      "name": "ShipStation",
+      "categories": [
+        "Shipping and order tracking"
+      ],
+      "aliases": [
+        "shipstation"
+      ]
+    },
+    {
+      "name": "Shippo",
+      "categories": [
+        "Shipping and order tracking"
+      ],
+      "aliases": [
+        "shippo"
+      ]
+    },
+    {
+      "name": "AfterShip",
+      "categories": [
+        "Shipping and order tracking"
+      ],
+      "aliases": [
+        "aftership"
+      ]
+    },
+    {
+      "name": "Parcel Panel",
+      "categories": [
+        "Shipping and order tracking"
+      ],
+      "aliases": [
+        "parcel panel",
+        "parcelpanel"
+      ]
+    },
+    {
+      "name": "Narvar",
+      "categories": [
+        "Shipping and order tracking"
+      ],
+      "aliases": [
+        "narvar"
+      ]
+    },
+    {
+      "name": "Easyship",
+      "categories": [
+        "Shipping and order tracking"
+      ],
+      "aliases": [
+        "easyship"
+      ]
+    },
+    {
+      "name": "Pirate Ship",
+      "categories": [
+        "Shipping and order tracking"
+      ],
+      "aliases": [
+        "pirate ship",
+        "pirateship"
+      ]
+    },
+    {
+      "name": "Loop Returns",
+      "categories": [
+        "Returns management"
+      ],
+      "aliases": [
+        "loop returns",
+        "loopreturn",
+        "loop return"
+      ]
+    },
+    {
+      "name": "ReturnGO",
+      "categories": [
+        "Returns management"
+      ],
+      "aliases": [
+        "returngo"
+      ]
+    },
+    {
+      "name": "Happy Returns",
+      "categories": [
+        "Returns management"
+      ],
+      "aliases": [
+        "happy returns"
+      ]
+    },
+    {
+      "name": "Return Prime",
+      "categories": [
+        "Returns management"
+      ],
+      "aliases": [
+        "return prime"
+      ]
+    },
+    {
+      "name": "PageFly",
+      "categories": [
+        "Landing page builders"
+      ],
+      "aliases": [
+        "pagefly"
+      ]
+    },
+    {
+      "name": "GemPages",
+      "categories": [
+        "Landing page builders"
+      ],
+      "aliases": [
+        "gempages"
+      ]
+    },
+    {
+      "name": "Shogun",
+      "categories": [
+        "Landing page builders"
+      ],
+      "aliases": [
+        "shogun"
+      ]
+    },
+    {
+      "name": "EComposer",
+      "categories": [
+        "Landing page builders"
+      ],
+      "aliases": [
+        "ecomposer"
+      ]
+    },
+    {
+      "name": "Replo",
+      "categories": [
+        "Landing page builders"
+      ],
+      "aliases": [
+        "replo"
+      ]
+    },
+    {
+      "name": "Unbounce",
+      "categories": [
+        "Landing page builders"
+      ],
+      "aliases": [
+        "unbounce"
+      ]
+    },
+    {
+      "name": "Instapage",
+      "categories": [
+        "Landing page builders"
+      ],
+      "aliases": [
+        "instapage"
+      ]
+    },
+    {
+      "name": "Wix",
+      "categories": [
+        "Website builders"
+      ],
+      "aliases": [
+        "wix com",
+        "wix"
+      ]
+    },
+    {
+      "name": "Squarespace",
+      "categories": [
+        "Website builders"
+      ],
+      "aliases": [
+        "squarespace"
+      ]
+    },
+    {
+      "name": "Webflow",
+      "categories": [
+        "Website builders"
+      ],
+      "aliases": [
+        "webflow"
+      ]
+    },
+    {
+      "name": "Framer",
+      "categories": [
+        "Website builders"
+      ],
+      "aliases": [
+        "framer"
+      ]
+    },
+    {
+      "name": "WordPress.com",
+      "categories": [
+        "Website builders"
+      ],
+      "aliases": [
+        "wordpress"
+      ]
+    },
+    {
+      "name": "Shopify",
+      "categories": [
+        "Online store platforms"
+      ],
+      "aliases": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "BigCommerce",
+      "categories": [
+        "Online store platforms"
+      ],
+      "aliases": [
+        "bigcommerce"
+      ]
+    },
+    {
+      "name": "Squarespace Commerce",
+      "categories": [
+        "Online store platforms"
+      ],
+      "aliases": [
+        "squarespace commerce"
+      ]
+    },
+    {
+      "name": "Gorgias",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "gorgias"
+      ]
+    },
+    {
+      "name": "Zendesk",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "zendesk"
+      ]
+    },
+    {
+      "name": "Intercom",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "intercom"
+      ]
+    },
+    {
+      "name": "Help Scout",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "help scout",
+        "helpscout"
+      ]
+    },
+    {
+      "name": "Freshdesk",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "freshdesk"
+      ]
+    },
+    {
+      "name": "Tidio",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "tidio"
+      ]
+    },
+    {
+      "name": "Richpanel",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "richpanel"
+      ]
+    },
+    {
+      "name": "Re:amaze",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "reamaze",
+        "re amaze"
+      ]
+    },
+    {
+      "name": "Front",
+      "categories": [
+        "Customer support"
+      ],
+      "aliases": [
+        "front app",
+        "frontapp"
+      ]
+    },
+    {
+      "name": "Triple Whale",
+      "categories": [
+        "Marketing analytics"
+      ],
+      "aliases": [
+        "triple whale",
+        "triplewhale"
+      ]
+    },
+    {
+      "name": "Northbeam",
+      "categories": [
+        "Marketing analytics"
+      ],
+      "aliases": [
+        "northbeam"
+      ]
+    },
+    {
+      "name": "Hyros",
+      "categories": [
+        "Marketing analytics"
+      ],
+      "aliases": [
+        "hyros"
+      ]
+    },
+    {
+      "name": "Polar Analytics",
+      "categories": [
+        "Marketing analytics"
+      ],
+      "aliases": [
+        "polar analytics"
+      ]
+    },
+    {
+      "name": "Lifetimely",
+      "categories": [
+        "Marketing analytics"
+      ],
+      "aliases": [
+        "lifetimely"
+      ]
+    },
+    {
+      "name": "Cometly",
+      "categories": [
+        "Marketing analytics"
+      ],
+      "aliases": [
+        "cometly"
+      ]
+    },
+    {
+      "name": "Hotjar",
+      "categories": [
+        "Website behavior analytics"
+      ],
+      "aliases": [
+        "hotjar"
+      ]
+    },
+    {
+      "name": "Lucky Orange",
+      "categories": [
+        "Website behavior analytics"
+      ],
+      "aliases": [
+        "lucky orange",
+        "luckyorange"
+      ]
+    },
+    {
+      "name": "FullStory",
+      "categories": [
+        "Website behavior analytics"
+      ],
+      "aliases": [
+        "fullstory"
+      ]
+    },
+    {
+      "name": "Mouseflow",
+      "categories": [
+        "Website behavior analytics"
+      ],
+      "aliases": [
+        "mouseflow"
+      ]
+    },
+    {
+      "name": "Contentsquare",
+      "categories": [
+        "Website behavior analytics"
+      ],
+      "aliases": [
+        "contentsquare"
+      ]
+    },
+    {
+      "name": "Semrush",
+      "categories": [
+        "SEO and keyword research"
+      ],
+      "aliases": [
+        "semrush"
+      ]
+    },
+    {
+      "name": "Ahrefs",
+      "categories": [
+        "SEO and keyword research"
+      ],
+      "aliases": [
+        "ahrefs"
+      ]
+    },
+    {
+      "name": "Moz",
+      "categories": [
+        "SEO and keyword research"
+      ],
+      "aliases": [
+        "moz com",
+        "moz pro"
+      ]
+    },
+    {
+      "name": "Ubersuggest",
+      "categories": [
+        "SEO and keyword research"
+      ],
+      "aliases": [
+        "ubersuggest"
+      ]
+    },
+    {
+      "name": "SE Ranking",
+      "categories": [
+        "SEO and keyword research"
+      ],
+      "aliases": [
+        "se ranking",
+        "seranking"
+      ]
+    },
+    {
+      "name": "Mangools",
+      "categories": [
+        "SEO and keyword research"
+      ],
+      "aliases": [
+        "mangools"
+      ]
+    },
+    {
+      "name": "Hootsuite",
+      "categories": [
+        "Social media scheduling"
+      ],
+      "aliases": [
+        "hootsuite"
+      ]
+    },
+    {
+      "name": "Buffer",
+      "categories": [
+        "Social media scheduling"
+      ],
+      "aliases": [
+        "buffer com",
+        "buffer"
+      ]
+    },
+    {
+      "name": "Later",
+      "categories": [
+        "Social media scheduling"
+      ],
+      "aliases": [
+        "later com",
+        "later social",
+        "later media"
+      ]
+    },
+    {
+      "name": "Sprout Social",
+      "categories": [
+        "Social media scheduling"
+      ],
+      "aliases": [
+        "sprout social",
+        "sproutsocial"
+      ]
+    },
+    {
+      "name": "SocialBee",
+      "categories": [
+        "Social media scheduling"
+      ],
+      "aliases": [
+        "socialbee"
+      ]
+    },
+    {
+      "name": "Loomly",
+      "categories": [
+        "Social media scheduling"
+      ],
+      "aliases": [
+        "loomly"
+      ]
+    },
+    {
+      "name": "Metricool",
+      "categories": [
+        "Social media scheduling"
+      ],
+      "aliases": [
+        "metricool"
+      ]
+    },
+    {
+      "name": "Meta Ads",
+      "categories": [
+        "Advertising"
+      ],
+      "aliases": [
+        "facebook ads",
+        "facebk ads",
+        "meta ads",
+        "facebook ad",
+        "facebk"
+      ],
+      "usage_based": true
+    },
+    {
+      "name": "Google Ads",
+      "categories": [
+        "Advertising"
+      ],
+      "aliases": [
+        "google ads",
+        "google adwords"
+      ],
+      "usage_based": true
+    },
+    {
+      "name": "TikTok Ads",
+      "categories": [
+        "Advertising"
+      ],
+      "aliases": [
+        "tiktok ads"
+      ],
+      "usage_based": true
+    },
+    {
+      "name": "Microsoft Advertising",
+      "categories": [
+        "Advertising"
+      ],
+      "aliases": [
+        "microsoft advertising"
+      ],
+      "usage_based": true
+    },
+    {
+      "name": "Canva",
+      "categories": [
+        "Design tools"
+      ],
+      "aliases": [
+        "canva"
+      ]
+    },
+    {
+      "name": "Adobe Creative Cloud",
+      "categories": [
+        "Design tools"
+      ],
+      "aliases": [
+        "adobe"
+      ]
+    },
+    {
+      "name": "Figma",
+      "categories": [
+        "Design tools"
+      ],
+      "aliases": [
+        "figma"
+      ]
+    },
+    {
+      "name": "Sketch",
+      "categories": [
+        "Design tools"
+      ],
+      "aliases": [
+        "sketch com",
+        "sketch bv"
+      ]
+    },
+    {
+      "name": "CorelDRAW",
+      "categories": [
+        "Design tools"
+      ],
+      "aliases": [
+        "coreldraw"
+      ]
+    },
+    {
+      "name": "Envato",
+      "categories": [
+        "Stock media"
+      ],
+      "aliases": [
+        "envato"
+      ]
+    },
+    {
+      "name": "Shutterstock",
+      "categories": [
+        "Stock media"
+      ],
+      "aliases": [
+        "shutterstock"
+      ]
+    },
+    {
+      "name": "Freepik",
+      "categories": [
+        "Stock media"
+      ],
+      "aliases": [
+        "freepik"
+      ]
+    },
+    {
+      "name": "Getty Images",
+      "categories": [
+        "Stock media"
+      ],
+      "aliases": [
+        "getty images"
+      ]
+    },
+    {
+      "name": "Epidemic Sound",
+      "categories": [
+        "Stock media"
+      ],
+      "aliases": [
+        "epidemic sound"
+      ]
+    },
+    {
+      "name": "Artlist",
+      "categories": [
+        "Stock media"
+      ],
+      "aliases": [
+        "artlist"
+      ]
+    },
+    {
+      "name": "CapCut",
+      "categories": [
+        "Video editing and screen recording"
+      ],
+      "aliases": [
+        "capcut"
+      ]
+    },
+    {
+      "name": "Descript",
+      "categories": [
+        "Video editing and screen recording"
+      ],
+      "aliases": [
+        "descript"
+      ]
+    },
+    {
+      "name": "Loom",
+      "categories": [
+        "Video editing and screen recording"
+      ],
+      "aliases": [
+        "loom com",
+        "loom inc",
+        "useloom"
+      ]
+    },
+    {
+      "name": "Camtasia",
+      "categories": [
+        "Video editing and screen recording"
+      ],
+      "aliases": [
+        "camtasia",
+        "techsmith"
+      ]
+    },
+    {
+      "name": "Premiere Pro",
+      "categories": [
+        "Video editing and screen recording"
+      ],
+      "aliases": [
+        "premiere pro"
+      ]
+    },
+    {
+      "name": "Netflix",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "netflix"
+      ]
+    },
+    {
+      "name": "Hulu",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "hulu"
+      ]
+    },
+    {
+      "name": "Disney+",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "disney plus",
+        "disneyplus",
+        "disney"
+      ]
+    },
+    {
+      "name": "Max",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "hbo max",
+        "hbomax",
+        "max com",
+        "hbo"
+      ]
+    },
+    {
+      "name": "Paramount+",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "paramount plus",
+        "paramountplus",
+        "paramount"
+      ]
+    },
+    {
+      "name": "Peacock",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "peacock"
+      ]
+    },
+    {
+      "name": "Apple TV+",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "apple tv"
+      ]
+    },
+    {
+      "name": "Prime Video",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "prime video",
+        "amazon prime video"
+      ]
+    },
+    {
+      "name": "Crunchyroll",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "crunchyroll"
+      ]
+    },
+    {
+      "name": "Discovery+",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "discovery plus",
+        "discoveryplus"
+      ]
+    },
+    {
+      "name": "MUBI",
+      "categories": [
+        "Video streaming"
+      ],
+      "aliases": [
+        "mubi"
+      ]
+    },
+    {
+      "name": "YouTube TV",
+      "categories": [
+        "Live TV streaming"
+      ],
+      "aliases": [
+        "youtube tv",
+        "youtubetv"
+      ]
+    },
+    {
+      "name": "Sling TV",
+      "categories": [
+        "Live TV streaming"
+      ],
+      "aliases": [
+        "sling tv",
+        "sling"
+      ]
+    },
+    {
+      "name": "Fubo",
+      "categories": [
+        "Live TV streaming"
+      ],
+      "aliases": [
+        "fubo",
+        "fubotv"
+      ]
+    },
+    {
+      "name": "DirecTV Stream",
+      "categories": [
+        "Live TV streaming"
+      ],
+      "aliases": [
+        "directv stream"
+      ]
+    },
+    {
+      "name": "Spotify",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "spotify"
+      ]
+    },
+    {
+      "name": "Apple Music",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "apple music"
+      ]
+    },
+    {
+      "name": "YouTube Music",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "youtube music"
+      ]
+    },
+    {
+      "name": "YouTube Premium",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "youtube premium",
+        "youtubepremium"
+      ]
+    },
+    {
+      "name": "Tidal",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "tidal"
+      ]
+    },
+    {
+      "name": "Amazon Music",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "amazon music"
+      ]
+    },
+    {
+      "name": "Deezer",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "deezer"
+      ]
+    },
+    {
+      "name": "SoundCloud",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "soundcloud"
+      ]
+    },
+    {
+      "name": "Pandora",
+      "categories": [
+        "Music streaming"
+      ],
+      "aliases": [
+        "pandora"
+      ]
+    },
+    {
+      "name": "Audible",
+      "categories": [
+        "Audiobooks and reading"
+      ],
+      "aliases": [
+        "audible"
+      ]
+    },
+    {
+      "name": "Kindle Unlimited",
+      "categories": [
+        "Audiobooks and reading"
+      ],
+      "aliases": [
+        "kindle unlimited",
+        "kindle unltd"
+      ]
+    },
+    {
+      "name": "Everand",
+      "categories": [
+        "Audiobooks and reading"
+      ],
+      "aliases": [
+        "everand",
+        "scribd"
+      ]
+    },
+    {
+      "name": "Blinkist",
+      "categories": [
+        "Audiobooks and reading"
+      ],
+      "aliases": [
+        "blinkist"
+      ]
+    },
+    {
+      "name": "Dropbox",
+      "categories": [
+        "Cloud storage"
+      ],
+      "aliases": [
+        "dropbox"
+      ]
+    },
+    {
+      "name": "Google One",
+      "categories": [
+        "Cloud storage"
+      ],
+      "aliases": [
+        "google one",
+        "google storage"
+      ]
+    },
+    {
+      "name": "iCloud",
+      "categories": [
+        "Cloud storage"
+      ],
+      "aliases": [
+        "icloud"
+      ]
+    },
+    {
+      "name": "OneDrive",
+      "categories": [
+        "Cloud storage"
+      ],
+      "aliases": [
+        "onedrive"
+      ]
+    },
+    {
+      "name": "Box",
+      "categories": [
+        "Cloud storage"
+      ],
+      "aliases": [
+        "box com",
+        "box inc"
+      ]
+    },
+    {
+      "name": "pCloud",
+      "categories": [
+        "Cloud storage"
+      ],
+      "aliases": [
+        "pcloud"
+      ]
+    },
+    {
+      "name": "MEGA",
+      "categories": [
+        "Cloud storage"
+      ],
+      "aliases": [
+        "mega nz",
+        "mega limited"
+      ]
+    },
+    {
+      "name": "Sync.com",
+      "categories": [
+        "Cloud storage"
+      ],
+      "aliases": [
+        "sync com"
+      ]
+    },
+    {
+      "name": "Backblaze",
+      "categories": [
+        "Backup services"
+      ],
+      "aliases": [
+        "backblaze"
+      ]
+    },
+    {
+      "name": "Carbonite",
+      "categories": [
+        "Backup services"
+      ],
+      "aliases": [
+        "carbonite"
+      ]
+    },
+    {
+      "name": "IDrive",
+      "categories": [
+        "Backup services"
+      ],
+      "aliases": [
+        "idrive"
+      ]
+    },
+    {
+      "name": "Rewind",
+      "categories": [
+        "Backup services"
+      ],
+      "aliases": [
+        "rewind backups",
+        "rewind com",
+        "rewind io"
+      ]
+    },
+    {
+      "name": "1Password",
+      "categories": [
+        "Password managers"
+      ],
+      "aliases": [
+        "1password",
+        "agilebits"
+      ]
+    },
+    {
+      "name": "LastPass",
+      "categories": [
+        "Password managers"
+      ],
+      "aliases": [
+        "lastpass"
+      ]
+    },
+    {
+      "name": "Bitwarden",
+      "categories": [
+        "Password managers"
+      ],
+      "aliases": [
+        "bitwarden"
+      ]
+    },
+    {
+      "name": "Dashlane",
+      "categories": [
+        "Password managers"
+      ],
+      "aliases": [
+        "dashlane"
+      ]
+    },
+    {
+      "name": "Keeper",
+      "categories": [
+        "Password managers"
+      ],
+      "aliases": [
+        "keeper security",
+        "keepersecurity",
+        "keeper"
+      ]
+    },
+    {
+      "name": "NordPass",
+      "categories": [
+        "Password managers"
+      ],
+      "aliases": [
+        "nordpass"
+      ]
+    },
+    {
+      "name": "Proton Pass",
+      "categories": [
+        "Password managers"
+      ],
+      "aliases": [
+        "proton pass"
+      ]
+    },
+    {
+      "name": "NordVPN",
+      "categories": [
+        "VPN services"
+      ],
+      "aliases": [
+        "nordvpn",
+        "nord vpn"
+      ]
+    },
+    {
+      "name": "ExpressVPN",
+      "categories": [
+        "VPN services"
+      ],
+      "aliases": [
+        "expressvpn",
+        "express vpn"
+      ]
+    },
+    {
+      "name": "Surfshark",
+      "categories": [
+        "VPN services"
+      ],
+      "aliases": [
+        "surfshark"
+      ]
+    },
+    {
+      "name": "Proton VPN",
+      "categories": [
+        "VPN services"
+      ],
+      "aliases": [
+        "proton vpn",
+        "protonvpn"
+      ]
+    },
+    {
+      "name": "Mullvad",
+      "categories": [
+        "VPN services"
+      ],
+      "aliases": [
+        "mullvad"
+      ]
+    },
+    {
+      "name": "Private Internet Access",
+      "categories": [
+        "VPN services"
+      ],
+      "aliases": [
+        "private internet access"
+      ]
+    },
+    {
+      "name": "Asana",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "asana"
+      ]
+    },
+    {
+      "name": "Trello",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "trello"
+      ]
+    },
+    {
+      "name": "Monday.com",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "monday com",
+        "mondaycom"
+      ]
+    },
+    {
+      "name": "ClickUp",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "clickup"
+      ]
+    },
+    {
+      "name": "Jira",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "jira"
+      ]
+    },
+    {
+      "name": "Linear",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "linear app",
+        "linear"
+      ]
+    },
+    {
+      "name": "Basecamp",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "basecamp"
+      ]
+    },
+    {
+      "name": "Wrike",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "wrike"
+      ]
+    },
+    {
+      "name": "Smartsheet",
+      "categories": [
+        "Project management"
+      ],
+      "aliases": [
+        "smartsheet"
+      ]
+    },
+    {
+      "name": "Notion",
+      "categories": [
+        "Note-taking"
+      ],
+      "aliases": [
+        "notion"
+      ]
+    },
+    {
+      "name": "Evernote",
+      "categories": [
+        "Note-taking"
+      ],
+      "aliases": [
+        "evernote"
+      ]
+    },
+    {
+      "name": "Obsidian",
+      "categories": [
+        "Note-taking"
+      ],
+      "aliases": [
+        "obsidian md",
+        "obsidian"
+      ]
+    },
+    {
+      "name": "Roam Research",
+      "categories": [
+        "Note-taking"
+      ],
+      "aliases": [
+        "roam research"
+      ]
+    },
+    {
+      "name": "Bear",
+      "categories": [
+        "Note-taking"
+      ],
+      "aliases": [
+        "bear notes",
+        "shiny frog"
+      ]
+    },
+    {
+      "name": "Craft",
+      "categories": [
+        "Note-taking"
+      ],
+      "aliases": [
+        "craft docs",
+        "craft do"
+      ]
+    },
+    {
+      "name": "Mem",
+      "categories": [
+        "Note-taking"
+      ],
+      "aliases": [
+        "mem labs",
+        "mem ai"
+      ]
+    },
+    {
+      "name": "Slack",
+      "categories": [
+        "Team messaging"
+      ],
+      "aliases": [
+        "slack"
+      ]
+    },
+    {
+      "name": "Microsoft Teams",
+      "categories": [
+        "Team messaging"
+      ],
+      "aliases": [
+        "microsoft teams",
+        "ms teams"
+      ]
+    },
+    {
+      "name": "Discord Nitro",
+      "categories": [
+        "Team messaging"
+      ],
+      "aliases": [
+        "discord"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "categories": [
+        "Video meetings"
+      ],
+      "aliases": [
+        "zoom us",
+        "zoom com",
+        "zoom video",
+        "zoom"
+      ]
+    },
+    {
+      "name": "Webex",
+      "categories": [
+        "Video meetings"
+      ],
+      "aliases": [
+        "webex"
+      ]
+    },
+    {
+      "name": "GoTo Meeting",
+      "categories": [
+        "Video meetings"
+      ],
+      "aliases": [
+        "goto meeting",
+        "gotomeeting"
+      ]
+    },
+    {
+      "name": "Around",
+      "categories": [
+        "Video meetings"
+      ],
+      "aliases": [
+        "around video"
+      ]
+    },
+    {
+      "name": "Otter.ai",
+      "categories": [
+        "Meeting transcription"
+      ],
+      "aliases": [
+        "otter ai",
+        "otter"
+      ]
+    },
+    {
+      "name": "Fireflies.ai",
+      "categories": [
+        "Meeting transcription"
+      ],
+      "aliases": [
+        "fireflies ai",
+        "fireflies"
+      ]
+    },
+    {
+      "name": "Fathom",
+      "categories": [
+        "Meeting transcription"
+      ],
+      "aliases": [
+        "fathom video",
+        "fathom"
+      ]
+    },
+    {
+      "name": "Read AI",
+      "categories": [
+        "Meeting transcription"
+      ],
+      "aliases": [
+        "read ai"
+      ]
+    },
+    {
+      "name": "Granola",
+      "categories": [
+        "Meeting transcription"
+      ],
+      "aliases": [
+        "granola"
+      ]
+    },
+    {
+      "name": "Google Workspace",
+      "categories": [
+        "Office productivity suites"
+      ],
+      "aliases": [
+        "google workspace",
+        "gsuite",
+        "google gsuite"
+      ]
+    },
+    {
+      "name": "Microsoft 365",
+      "categories": [
+        "Office productivity suites"
+      ],
+      "aliases": [
+        "microsoft 365",
+        "microsoft365",
+        "office 365",
+        "office365",
+        "msft 365",
+        "microsoft office"
+      ]
+    },
+    {
+      "name": "Zapier",
+      "categories": [
+        "Workflow automation"
+      ],
+      "aliases": [
+        "zapier"
+      ]
+    },
+    {
+      "name": "Make",
+      "categories": [
+        "Workflow automation"
+      ],
+      "aliases": [
+        "make com",
+        "integromat"
+      ]
+    },
+    {
+      "name": "IFTTT",
+      "categories": [
+        "Workflow automation"
+      ],
+      "aliases": [
+        "ifttt"
+      ]
+    },
+    {
+      "name": "n8n",
+      "categories": [
+        "Workflow automation"
+      ],
+      "aliases": [
+        "n8n"
+      ]
+    },
+    {
+      "name": "Pipedream",
+      "categories": [
+        "Workflow automation"
+      ],
+      "aliases": [
+        "pipedream"
+      ]
+    },
+    {
+      "name": "QuickBooks",
+      "categories": [
+        "Accounting"
+      ],
+      "aliases": [
+        "quickbooks",
+        "quickbook",
+        "intuit qbooks",
+        "qbooks"
+      ]
+    },
+    {
+      "name": "Xero",
+      "categories": [
+        "Accounting"
+      ],
+      "aliases": [
+        "xero"
+      ]
+    },
+    {
+      "name": "FreshBooks",
+      "categories": [
+        "Accounting"
+      ],
+      "aliases": [
+        "freshbooks"
+      ]
+    },
+    {
+      "name": "Wave Accounting",
+      "categories": [
+        "Accounting"
+      ],
+      "aliases": [
+        "wave apps",
+        "wave accounting",
+        "wavehq"
+      ]
+    },
+    {
+      "name": "Bench",
+      "categories": [
+        "Accounting"
+      ],
+      "aliases": [
+        "bench accounting"
+      ]
+    },
+    {
+      "name": "HubSpot",
+      "categories": [
+        "CRM"
+      ],
+      "aliases": [
+        "hubspot"
+      ]
+    },
+    {
+      "name": "Salesforce",
+      "categories": [
+        "CRM"
+      ],
+      "aliases": [
+        "salesforce"
+      ]
+    },
+    {
+      "name": "Pipedrive",
+      "categories": [
+        "CRM"
+      ],
+      "aliases": [
+        "pipedrive"
+      ]
+    },
+    {
+      "name": "Attio",
+      "categories": [
+        "CRM"
+      ],
+      "aliases": [
+        "attio"
+      ]
+    },
+    {
+      "name": "Close",
+      "categories": [
+        "CRM"
+      ],
+      "aliases": [
+        "close com",
+        "close io"
+      ]
+    },
+    {
+      "name": "Zoho CRM",
+      "categories": [
+        "CRM"
+      ],
+      "aliases": [
+        "zoho crm"
+      ]
+    },
+    {
+      "name": "Calendly",
+      "categories": [
+        "Scheduling"
+      ],
+      "aliases": [
+        "calendly"
+      ]
+    },
+    {
+      "name": "Cal.com",
+      "categories": [
+        "Scheduling"
+      ],
+      "aliases": [
+        "cal com"
+      ]
+    },
+    {
+      "name": "Acuity Scheduling",
+      "categories": [
+        "Scheduling"
+      ],
+      "aliases": [
+        "acuity scheduling",
+        "acuityscheduling"
+      ]
+    },
+    {
+      "name": "SavvyCal",
+      "categories": [
+        "Scheduling"
+      ],
+      "aliases": [
+        "savvycal"
+      ]
+    },
+    {
+      "name": "Doodle",
+      "categories": [
+        "Scheduling"
+      ],
+      "aliases": [
+        "doodle com"
+      ]
+    },
+    {
+      "name": "Typeform",
+      "categories": [
+        "Forms and surveys"
+      ],
+      "aliases": [
+        "typeform"
+      ]
+    },
+    {
+      "name": "Jotform",
+      "categories": [
+        "Forms and surveys"
+      ],
+      "aliases": [
+        "jotform"
+      ]
+    },
+    {
+      "name": "SurveyMonkey",
+      "categories": [
+        "Forms and surveys"
+      ],
+      "aliases": [
+        "surveymonkey"
+      ]
+    },
+    {
+      "name": "Tally",
+      "categories": [
+        "Forms and surveys"
+      ],
+      "aliases": [
+        "tally so"
+      ]
+    },
+    {
+      "name": "Formstack",
+      "categories": [
+        "Forms and surveys"
+      ],
+      "aliases": [
+        "formstack"
+      ]
+    },
+    {
+      "name": "DocuSign",
+      "categories": [
+        "E-signatures"
+      ],
+      "aliases": [
+        "docusign"
+      ]
+    },
+    {
+      "name": "Dropbox Sign",
+      "categories": [
+        "E-signatures"
+      ],
+      "aliases": [
+        "dropbox sign",
+        "hellosign"
+      ]
+    },
+    {
+      "name": "PandaDoc",
+      "categories": [
+        "E-signatures"
+      ],
+      "aliases": [
+        "pandadoc"
+      ]
+    },
+    {
+      "name": "Adobe Sign",
+      "categories": [
+        "E-signatures"
+      ],
+      "aliases": [
+        "adobe sign"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "categories": [
+        "Web hosting"
+      ],
+      "aliases": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "Netlify",
+      "categories": [
+        "Web hosting"
+      ],
+      "aliases": [
+        "netlify"
+      ]
+    },
+    {
+      "name": "Heroku",
+      "categories": [
+        "Web hosting"
+      ],
+      "aliases": [
+        "heroku"
+      ]
+    },
+    {
+      "name": "DigitalOcean",
+      "categories": [
+        "Web hosting"
+      ],
+      "aliases": [
+        "digitalocean",
+        "digital ocean"
+      ]
+    },
+    {
+      "name": "Render",
+      "categories": [
+        "Web hosting"
+      ],
+      "aliases": [
+        "render com"
+      ]
+    },
+    {
+      "name": "Railway",
+      "categories": [
+        "Web hosting"
+      ],
+      "aliases": [
+        "railway app"
+      ]
+    },
+    {
+      "name": "Fly.io",
+      "categories": [
+        "Web hosting"
+      ],
+      "aliases": [
+        "fly io"
+      ]
+    },
+    {
+      "name": "Linode",
+      "categories": [
+        "Web hosting"
+      ],
+      "aliases": [
+        "linode",
+        "akamai linode"
+      ]
+    },
+    {
+      "name": "GoDaddy",
+      "categories": [
+        "Domains and DNS"
+      ],
+      "aliases": [
+        "godaddy"
+      ]
+    },
+    {
+      "name": "Namecheap",
+      "categories": [
+        "Domains and DNS"
+      ],
+      "aliases": [
+        "namecheap"
+      ]
+    },
+    {
+      "name": "Cloudflare",
+      "categories": [
+        "Domains and DNS"
+      ],
+      "aliases": [
+        "cloudflare"
+      ]
+    },
+    {
+      "name": "Porkbun",
+      "categories": [
+        "Domains and DNS"
+      ],
+      "aliases": [
+        "porkbun"
+      ]
+    },
+    {
+      "name": "Hover",
+      "categories": [
+        "Domains and DNS"
+      ],
+      "aliases": [
+        "hover com"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "categories": [
+        "Code hosting"
+      ],
+      "aliases": [
+        "github"
+      ]
+    },
+    {
+      "name": "GitLab",
+      "categories": [
+        "Code hosting"
+      ],
+      "aliases": [
+        "gitlab"
+      ]
+    },
+    {
+      "name": "Bitbucket",
+      "categories": [
+        "Code hosting"
+      ],
+      "aliases": [
+        "bitbucket"
+      ]
+    },
+    {
+      "name": "Amazon Web Services",
+      "categories": [
+        "Cloud infrastructure"
+      ],
+      "aliases": [
+        "amazon web services",
+        "aws",
+        "amzn aws"
+      ],
+      "usage_based": true
+    },
+    {
+      "name": "Google Cloud",
+      "categories": [
+        "Cloud infrastructure"
+      ],
+      "aliases": [
+        "google cloud"
+      ],
+      "usage_based": true
+    },
+    {
+      "name": "Microsoft Azure",
+      "categories": [
+        "Cloud infrastructure"
+      ],
+      "aliases": [
+        "microsoft azure",
+        "ms azure"
+      ],
+      "usage_based": true
+    },
+    {
+      "name": "Airtable",
+      "categories": [
+        "Databases and spreadsheets"
+      ],
+      "aliases": [
+        "airtable"
+      ]
+    },
+    {
+      "name": "Coda",
+      "categories": [
+        "Databases and spreadsheets"
+      ],
+      "aliases": [
+        "coda io"
+      ]
+    },
+    {
+      "name": "Retool",
+      "categories": [
+        "Databases and spreadsheets"
+      ],
+      "aliases": [
+        "retool"
+      ]
+    },
+    {
+      "name": "Supabase",
+      "categories": [
+        "Databases and spreadsheets"
+      ],
+      "aliases": [
+        "supabase"
+      ]
+    },
+    {
+      "name": "Planet Fitness",
+      "categories": [
+        "Fitness and wellness"
+      ],
+      "aliases": [
+        "planet fitness"
+      ]
+    },
+    {
+      "name": "Peloton",
+      "categories": [
+        "Fitness and wellness"
+      ],
+      "aliases": [
+        "peloton"
+      ]
+    },
+    {
+      "name": "Strava",
+      "categories": [
+        "Fitness and wellness"
+      ],
+      "aliases": [
+        "strava"
+      ]
+    },
+    {
+      "name": "ClassPass",
+      "categories": [
+        "Fitness and wellness"
+      ],
+      "aliases": [
+        "classpass"
+      ]
+    },
+    {
+      "name": "Apple Fitness+",
+      "categories": [
+        "Fitness and wellness"
+      ],
+      "aliases": [
+        "apple fitness"
+      ]
+    },
+    {
+      "name": "WHOOP",
+      "categories": [
+        "Fitness and wellness"
+      ],
+      "aliases": [
+        "whoop"
+      ]
+    },
+    {
+      "name": "Fitbod",
+      "categories": [
+        "Fitness and wellness"
+      ],
+      "aliases": [
+        "fitbod"
+      ]
+    },
+    {
+      "name": "Calm",
+      "categories": [
+        "Meditation"
+      ],
+      "aliases": [
+        "calm com",
+        "calm app"
+      ]
+    },
+    {
+      "name": "Headspace",
+      "categories": [
+        "Meditation"
+      ],
+      "aliases": [
+        "headspace"
+      ]
+    },
+    {
+      "name": "Insight Timer",
+      "categories": [
+        "Meditation"
+      ],
+      "aliases": [
+        "insight timer"
+      ]
+    },
+    {
+      "name": "The New York Times",
+      "categories": [
+        "News"
+      ],
+      "aliases": [
+        "new york times",
+        "nytimes",
+        "nyt"
+      ]
+    },
+    {
+      "name": "The Washington Post",
+      "categories": [
+        "News"
+      ],
+      "aliases": [
+        "washington post",
+        "wapo"
+      ]
+    },
+    {
+      "name": "The Wall Street Journal",
+      "categories": [
+        "News"
+      ],
+      "aliases": [
+        "wall street journal",
+        "wsj"
+      ]
+    },
+    {
+      "name": "The Economist",
+      "categories": [
+        "News"
+      ],
+      "aliases": [
+        "the economist",
+        "economist"
+      ]
+    },
+    {
+      "name": "Duolingo",
+      "categories": [
+        "Online learning"
+      ],
+      "aliases": [
+        "duolingo"
+      ]
+    },
+    {
+      "name": "Coursera",
+      "categories": [
+        "Online learning"
+      ],
+      "aliases": [
+        "coursera"
+      ]
+    },
+    {
+      "name": "MasterClass",
+      "categories": [
+        "Online learning"
+      ],
+      "aliases": [
+        "masterclass"
+      ]
+    },
+    {
+      "name": "Skillshare",
+      "categories": [
+        "Online learning"
+      ],
+      "aliases": [
+        "skillshare"
+      ]
+    },
+    {
+      "name": "LinkedIn Learning",
+      "categories": [
+        "Online learning"
+      ],
+      "aliases": [
+        "linkedin learning"
+      ]
+    },
+    {
+      "name": "Amazon Prime",
+      "categories": [
+        "Shopping memberships"
+      ],
+      "aliases": [
+        "amazon prime",
+        "amzn prime",
+        "amazon prim"
+      ]
+    },
+    {
+      "name": "Walmart+",
+      "categories": [
+        "Shopping memberships"
+      ],
+      "aliases": [
+        "walmart plus",
+        "wmt plus",
+        "walmart+"
+      ]
+    },
+    {
+      "name": "Costco",
+      "categories": [
+        "Shopping memberships"
+      ],
+      "aliases": [
+        "costco membership",
+        "costco annual"
+      ]
+    },
+    {
+      "name": "Instacart+",
+      "categories": [
+        "Shopping memberships"
+      ],
+      "aliases": [
+        "instacart express",
+        "instacart plus",
+        "instacart+"
+      ]
+    },
+    {
+      "name": "DashPass",
+      "categories": [
+        "Shopping memberships"
+      ],
+      "aliases": [
+        "dashpass"
+      ]
+    },
+    {
+      "name": "Apple App Store",
+      "categories": [
+        "Aggregated app billing"
+      ],
+      "aliases": [
+        "apple com bill",
+        "apple services",
+        "itunes com bill"
+      ]
+    },
+    {
+      "name": "Google Play",
+      "categories": [
+        "Aggregated app billing"
+      ],
+      "aliases": [
+        "google play"
+      ]
+    },
+    {
+      "name": "Amazon Digital",
+      "categories": [
+        "Aggregated app billing"
+      ],
+      "aliases": [
+        "amazon digital",
+        "amzn digital"
+      ]
+    },
+    {
+      "name": "Verizon",
+      "categories": [
+        "Utilities"
+      ],
+      "aliases": [
+        "verizon"
+      ]
+    },
+    {
+      "name": "AT&T",
+      "categories": [
+        "Utilities"
+      ],
+      "aliases": [
+        "at and t",
+        "att"
+      ]
+    },
+    {
+      "name": "T-Mobile",
+      "categories": [
+        "Utilities"
+      ],
+      "aliases": [
+        "t mobile",
+        "tmobile"
+      ]
+    },
+    {
+      "name": "Comcast",
+      "categories": [
+        "Utilities"
+      ],
+      "aliases": [
+        "comcast",
+        "xfinity"
+      ]
+    }
+  ]
+}

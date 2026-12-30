@@ -1,0 +1,5 @@
+Transaction Date,Clearing Date,Description,Merchant,Category,Type,Amount (USD),Purchased By
+10/04/2026,10/05/2026,SPOTIFY USA,Spotify,Entertainment,Purchase,11.99,Example User
+11/04/2026,11/05/2026,SPOTIFY USA,Spotify,Entertainment,Purchase,11.99,Example User
+12/04/2026,12/05/2026,SPOTIFY USA,Spotify,Entertainment,Purchase,11.99,Example User
+12/06/2026,12/06/2026,ACH DEPOSIT INTERNET TRANSFER,ACH Deposit,Other,Payment,-35.97,Example User

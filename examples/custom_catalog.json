@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "merchants": [
+    {
+      "name": "BrightBundle Reviews",
+      "category": "Product reviews",
+      "aliases": [
+        "brightbundle",
+        "bright bundle reviews"
+      ]
+    }
+  ]
+}
